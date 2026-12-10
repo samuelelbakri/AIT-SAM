@@ -4,6 +4,7 @@ class Udalost:
         self.cas = datetime.datetime.now().replace(hour=int(hh), minute=int(mm))
         self.nazev = nazev
 
+#comment 
 
 if __name__ == "__main__":
 
