@@ -3,6 +3,7 @@ class Udalost:
         hh, mm = cas.split(":")
         self.cas = datetime.datetime.now().replace(hour=int(hh), minute=int(mm))
         self.nazev = nazev
+        print(self.nazev)
 
 
 if __name__ == "__main__":
